@@ -1,0 +1,114 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which planet is known as the Red Planet?",
+      "options": [
+        "Earth",
+        "Mars",
+        "Jupiter",
+        "Venus"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "question": "Who wrote the play 'Romeo and Juliet'?",
+      "options": [
+        "Charles Dickens",
+        "William Shakespeare",
+        "Leo Tolstoy",
+        "Mark Twain"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "question": "What is the largest mammal in the world?",
+      "options": [
+        "African Elephant",
+        "Blue Whale",
+        "Giraffe",
+        "Orca"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 4,
+      "question": "Which country is known as the Land of the Rising Sun?",
+      "options": [
+        "China",
+        "India",
+        "Japan",
+        "Thailand"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 5,
+      "question": "What is the capital city of Australia?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 6,
+      "question": "Which element has the chemical symbol 'O'?",
+      "options": [
+        "Gold",
+        "Oxygen",
+        "Osmium",
+        "Oxide"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 7,
+      "question": "Who was the first President of the United States?",
+      "options": [
+        "Abraham Lincoln",
+        "George Washington",
+        "John Adams",
+        "Thomas Jefferson"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 8,
+      "question": "In which year did World War II end?",
+      "options": [
+        "1942",
+        "1945",
+        "1948",
+        "1950"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 9,
+      "question": "Which organ in the human body purifies blood?",
+      "options": [
+        "Heart",
+        "Kidney",
+        "Liver",
+        "Lungs"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 10,
+      "question": "Which is the longest river in the world?",
+      "options": [
+        "Amazon River",
+        "Nile River",
+        "Yangtze River",
+        "Mississippi River"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}
